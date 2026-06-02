@@ -1,2 +1,1 @@
-# PhishShield
-Phishing URL Detection System
+# Phishing-URL-Detector
